@@ -1,0 +1,23 @@
+.eta-ew-wrap .eta-ew-table { margin-top: 12px; }
+.eta-ew-status {
+	display: inline-block;
+	padding: 1px 8px;
+	border-radius: 10px;
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: .4px;
+	background: #f0f0f1;
+	color: #50575e;
+}
+.eta-ew-status--valid { background: #d5f5e3; color: #0b6b3a; }
+.eta-ew-status--submitted { background: #e3eefd; color: #1a4f9c; }
+.eta-ew-status--queued,
+.eta-ew-status--draft { background: #fef4d7; color: #7a5b00; }
+.eta-ew-status--invalid,
+.eta-ew-status--rejected,
+.eta-ew-status--failed { background: #fbe3e4; color: #8a1f11; }
+.eta-ew-inline { display: inline; }
+.eta-ew-wrap textarea.code { direction: ltr; }
+.eta-ew-inline { display: inline-block; margin: 0; vertical-align: middle; }
+.eta-ew-table .button-small { line-height: 1.6; }
+.eta-ew-table td { vertical-align: middle; }
